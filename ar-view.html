@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>View in AR | Innovify XR</title>
+
+  <meta name="description" content="View 3D food models in AR (WebXR + Three.js)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-touch-fullscreen" content="yes">
+
+  <link rel="icon" href="images/logoxr.png" />
+
+  <script type="module" crossorigin src="./assets/arview-B8zzzcY5.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/style-DDQnapzr.js">
+  <link rel="stylesheet" crossorigin href="./assets/style-dZQRV-5K.css">
+</head>
+
+<body>
+<div id="viewer-root"></div>
+
+<div id="overlay">Loading 3D view…</div>
+
+<!-- iOS AR Button -->
+<a id="ios-ar-btn" rel="ar" href="#">View in AR</a>
+
+<!-- UI LAYER -->
+<div class="ar-ui">
+  <button id="backBtn" class="btn-back">← Back</button>
+
+  <div id="infoBox" class="info-box">
+    <button id="closeInfo" class="info-close">✕</button>
+    <h2 id="itemName"></h2>
+    <p id="itemDesc"></p>
+    <p id="itemPrice" class="price"></p>
+  </div>
+</div>
+  <!-- MAIN AR / 3D LOGIC -->
+
+</body>
+</html>
